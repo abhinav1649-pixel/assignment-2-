@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    text-align: center;
+    background-color: rgb(237, 235, 235);
+    
+}
+img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+}
+#top{
+    height: 70px;
+    background-color: rgb(111, 194, 118);
+    color: white;
+}
+a{
+    color: white;
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+    justify-content: center;
+}
+a:hover{
+    color: rgb(130, 130, 130);
+}
+table{
+    width: 480px;
+    height: 175px;
+    margin-left: auto;
+    margin-right: auto;
+}
+th, td {
+    border: 2px solid rgb(111, 194, 118);
+}
+th{
+    background-color: rgb(92, 222, 196);
+}
+div{
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    margin-left: auto;
+    margin-right: auto;
+    width: 480px;
+    height: 100px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; /* Centers horizontally */
+}
+button{
+    background-color: rgb(111, 194, 118);
+    height: 40px;
+    width: 150px;
+    color: white;
+    border-radius: 14px;
+}
+#about, #skills, #projects, #contact{
+    margin-bottom: 20px;
+}
+#lastline{
+    height: 20px;
+    width: 100%;
+    background-color: rgb(111, 194, 118);
+}
+#totop{
+    display: flex;
+    justify-content: flex-end;
+}
